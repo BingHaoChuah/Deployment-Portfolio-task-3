@@ -1,0 +1,7 @@
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\AzureDemo2.exe
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\AzureDemo2.dll
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\AzureDemo2.deps.json
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\AzureDemo2.runtimeconfig.json
+C:\SoftDeploy\AzureDemo2\AzureDemo2\obj\Release\net8.0\PubTmp\Out\AzureDemo2.pdb

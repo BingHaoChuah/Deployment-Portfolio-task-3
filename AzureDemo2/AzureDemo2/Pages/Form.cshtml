@@ -1,0 +1,46 @@
+﻿@page
+@model AzureDemo2.Pages.FormModel
+@{
+}
+<div class="text-center">
+    <form method="post">
+        <h3>Tell me about yourself</h3>
+        <table style="margin-right:auto; margin-left:auto">
+            <tr>
+                <td><label for="name">What's your name?</label></td>
+                <td>
+                    <input type="text" id="input_fName" name="firstname" placeholder="First name" />
+                    <br />
+                    <input type="text" id="input_lName" name="lastname" placeholder="Last name" />
+                </td>
+            </tr>
+            <tr>
+                <td><label for="age">How old are you?</label></td>
+                <td>
+                    <input type="number" id="input_age" name="age" />
+                </td>
+            </tr>
+            <tr>
+                <td><label for="likes">What do you like?</label></td>
+                <td>
+                    <input type="text" id="input_likes" name="likes" placeholder="Playing football, etc" />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Submit</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+@if (Model.ShowResults)
+{
+    <div class="text-center">
+        <h3>Here's what you told me:</h3>
+        <p>Your name is @Model.firstname @Model.lastname</p>
+        <p>You are @Model.age years old</p>
+        <p>You like @Model.likes</p>
+    </div>
+}
